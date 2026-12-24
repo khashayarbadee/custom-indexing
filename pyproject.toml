@@ -1,0 +1,24 @@
+[tool.poetry]
+package-mode = false
+name = "custom-indexing"
+version = "0.1.0"
+description = "Build, optimize and backtest custom versions of a stock index"
+authors = ["khashayarbadee"]
+
+[tool.poetry.dependencies]
+python = "^3.13"
+numpy = "^2.4.6"
+pandas = "^3.0.3"
+streamlit = "^1.61.1"
+altair = "^6.2.2"
+openpyxl = "^3.1.5"
+cvxpy = "^1.9.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ipykernel (>=7.3.0,<8.0.0)"
+]

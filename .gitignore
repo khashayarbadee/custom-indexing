@@ -1,0 +1,38 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+
+# Scratch / run artifacts
+_*.log
+*.tmp
+
+# Local website pages
+landing/
+
+# Local market data connector
+src/data_fetcher/
+
+# Licensed market data stays local. Only the simulated demo index is published.
+data/*
+!data/processed/
+data/processed/*
+!data/processed/demo/
