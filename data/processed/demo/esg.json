@@ -1,0 +1,765 @@
+{
+ "ZZ0036598603": {
+  "ticker": "ADAB.SIM",
+  "esg_score": 47.2,
+  "environmental_score": 34.37,
+  "social_score": 41.62,
+  "governance_score": 65.63
+ },
+ "ZZ0072573148": {
+  "ticker": "DLRO.SIM",
+  "esg_score": 49.82,
+  "environmental_score": 38.63,
+  "social_score": 42.74,
+  "governance_score": 68.09
+ },
+ "ZZ0194792030": {
+  "ticker": "AMIR.SIM",
+  "esg_score": 39.86,
+  "environmental_score": 23.75,
+  "social_score": 31.36,
+  "governance_score": 64.46
+ },
+ "ZZ0347305458": {
+  "ticker": "YRRO.SIM",
+  "esg_score": 53.01,
+  "environmental_score": 44.38,
+  "social_score": 39.38,
+  "governance_score": 75.27
+ },
+ "ZZ0602496620": {
+  "ticker": "GLDA.SIM",
+  "esg_score": 56.08,
+  "environmental_score": 42.81,
+  "social_score": 43.68,
+  "governance_score": 81.76
+ },
+ "ZZ0801631449": {
+  "ticker": "WNRO.SIM",
+  "esg_score": 55.47,
+  "environmental_score": 53.99,
+  "social_score": 38.92,
+  "governance_score": 73.5
+ },
+ "ZZ0830024806": {
+  "ticker": "KLDA.SIM",
+  "esg_score": 42.62,
+  "environmental_score": 27.55,
+  "social_score": 41.47,
+  "governance_score": 58.83
+ },
+ "ZZ1130071539": {
+  "ticker": "IHTH.SIM",
+  "esg_score": 39.54,
+  "environmental_score": 29.43,
+  "social_score": 27.85,
+  "governance_score": 61.35
+ },
+ "ZZ1201549819": {
+  "ticker": "IHDA.SIM",
+  "esg_score": 37.86,
+  "environmental_score": 25.89,
+  "social_score": 33.85,
+  "governance_score": 53.82
+ },
+ "ZZ1296140516": {
+  "ticker": "PLMI.SIM",
+  "esg_score": 45.46,
+  "environmental_score": 32.12,
+  "social_score": 33.51,
+  "governance_score": 70.76
+ },
+ "ZZ1301094757": {
+  "ticker": "BEVE.SIM",
+  "esg_score": 53.75,
+  "environmental_score": 47.6,
+  "social_score": 41.26,
+  "governance_score": 72.38
+ },
+ "ZZ1386941674": {
+  "ticker": "BENE.SIM",
+  "esg_score": null,
+  "environmental_score": null,
+  "social_score": null,
+  "governance_score": null
+ },
+ "ZZ1419114778": {
+  "ticker": "SLMI.SIM",
+  "esg_score": 58.75,
+  "environmental_score": 44.58,
+  "social_score": 48.14,
+  "governance_score": 83.52
+ },
+ "ZZ1432801047": {
+  "ticker": "CRMI.SIM",
+  "esg_score": 45.81,
+  "environmental_score": 38.49,
+  "social_score": 37.85,
+  "governance_score": 61.08
+ },
+ "ZZ1599133283": {
+  "ticker": "FNNE.SIM",
+  "esg_score": 31.34,
+  "environmental_score": 17.77,
+  "social_score": 19.73,
+  "governance_score": 56.51
+ },
+ "ZZ1663893630": {
+  "ticker": "PLNE.SIM",
+  "esg_score": 43.42,
+  "environmental_score": 21.8,
+  "social_score": 42.65,
+  "governance_score": 65.79
+ },
+ "ZZ1898157199": {
+  "ticker": "HLMI.SIM",
+  "esg_score": 37.32,
+  "environmental_score": 26.27,
+  "social_score": 27.67,
+  "governance_score": 58.02
+ },
+ "ZZ1989385576": {
+  "ticker": "OROW.SIM",
+  "esg_score": 60.08,
+  "environmental_score": 37.06,
+  "social_score": 56.73,
+  "governance_score": 86.44
+ },
+ "ZZ2048973576": {
+  "ticker": "UVEQ.SIM",
+  "esg_score": 86.53,
+  "environmental_score": 74.87,
+  "social_score": 87.6,
+  "governance_score": 97.12
+ },
+ "ZZ2053919043": {
+  "ticker": "TRVE.SIM",
+  "esg_score": 54.33,
+  "environmental_score": 56.38,
+  "social_score": 43.72,
+  "governance_score": 62.89
+ },
+ "ZZ2136342841": {
+  "ticker": "ENEB.SIM",
+  "esg_score": 45.56,
+  "environmental_score": 30.71,
+  "social_score": 35.15,
+  "governance_score": 70.81
+ },
+ "ZZ2274841448": {
+  "ticker": "ADAQ.SIM",
+  "esg_score": 58.95,
+  "environmental_score": 56.98,
+  "social_score": 48.96,
+  "governance_score": 70.92
+ },
+ "ZZ2293009183": {
+  "ticker": "QILR.SIM",
+  "esg_score": 62.87,
+  "environmental_score": 54.8,
+  "social_score": 57.6,
+  "governance_score": 76.2
+ },
+ "ZZ2420156857": {
+  "ticker": "HLRO.SIM",
+  "esg_score": 34.12,
+  "environmental_score": 23.57,
+  "social_score": 27.45,
+  "governance_score": 51.33
+ },
+ "ZZ2471804546": {
+  "ticker": "UROL.SIM",
+  "esg_score": 35.16,
+  "environmental_score": 31.72,
+  "social_score": 12.23,
+  "governance_score": 61.51
+ },
+ "ZZ2553604616": {
+  "ticker": "VRMI.SIM",
+  "esg_score": 49.47,
+  "environmental_score": 48.01,
+  "social_score": 40.09,
+  "governance_score": 60.31
+ },
+ "ZZ2634407179": {
+  "ticker": "ODAM.SIM",
+  "esg_score": 42.88,
+  "environmental_score": 36.01,
+  "social_score": 30.04,
+  "governance_score": 62.58
+ },
+ "ZZ2643260072": {
+  "ticker": "NRDA.SIM",
+  "esg_score": 24.21,
+  "environmental_score": 12.28,
+  "social_score": 10.95,
+  "governance_score": 49.4
+ },
+ "ZZ2645150628": {
+  "ticker": "MRRO.SIM",
+  "esg_score": 34.6,
+  "environmental_score": 23.65,
+  "social_score": 22.92,
+  "governance_score": 57.23
+ },
+ "ZZ2665849471": {
+  "ticker": "AVET.SIM",
+  "esg_score": 67.59,
+  "environmental_score": 53.83,
+  "social_score": 64.69,
+  "governance_score": 84.26
+ },
+ "ZZ2804973349": {
+  "ticker": "ODAB.SIM",
+  "esg_score": 42.01,
+  "environmental_score": 39.4,
+  "social_score": 31.97,
+  "governance_score": 54.66
+ },
+ "ZZ2994708844": {
+  "ticker": "QILD.SIM",
+  "esg_score": 66.51,
+  "environmental_score": 59.14,
+  "social_score": 56.15,
+  "governance_score": 84.23
+ },
+ "ZZ3071914776": {
+  "ticker": "TRRO.SIM",
+  "esg_score": 45.05,
+  "environmental_score": 38.01,
+  "social_score": 35.94,
+  "governance_score": 61.18
+ },
+ "ZZ3195254901": {
+  "ticker": "RSRO.SIM",
+  "esg_score": 43.71,
+  "environmental_score": 26.91,
+  "social_score": 42.48,
+  "governance_score": 61.74
+ },
+ "ZZ3437169313": {
+  "ticker": "FNDA.SIM",
+  "esg_score": 49.38,
+  "environmental_score": 22.68,
+  "social_score": 43.64,
+  "governance_score": 81.81
+ },
+ "ZZ3501087698": {
+  "ticker": "EDAR.SIM",
+  "esg_score": 43.07,
+  "environmental_score": 34.61,
+  "social_score": 31.21,
+  "governance_score": 63.39
+ },
+ "ZZ3558665271": {
+  "ticker": "ANET.SIM",
+  "esg_score": 56.15,
+  "environmental_score": 53.99,
+  "social_score": 33.51,
+  "governance_score": 80.95
+ },
+ "ZZ3565360056": {
+  "ticker": "QILM.SIM",
+  "esg_score": 56.82,
+  "environmental_score": 51.86,
+  "social_score": 44.49,
+  "governance_score": 74.12
+ },
+ "ZZ3744838311": {
+  "ticker": "JRTH.SIM",
+  "esg_score": 29.48,
+  "environmental_score": 13.16,
+  "social_score": 17.53,
+  "governance_score": 57.74
+ },
+ "ZZ3746682576": {
+  "ticker": "JRDA.SIM",
+  "esg_score": 51.99,
+  "environmental_score": 34.68,
+  "social_score": 52.37,
+  "governance_score": 68.92
+ },
+ "ZZ3768145353": {
+  "ticker": "RSDA.SIM",
+  "esg_score": 35.21,
+  "environmental_score": 24.79,
+  "social_score": 20.49,
+  "governance_score": 60.36
+ },
+ "ZZ3927061566": {
+  "ticker": "VRTH.SIM",
+  "esg_score": 29.16,
+  "environmental_score": 26.07,
+  "social_score": 12.23,
+  "governance_score": 49.17
+ },
+ "ZZ4749334868": {
+  "ticker": "ZLMI.SIM",
+  "esg_score": 51.7,
+  "environmental_score": 47.07,
+  "social_score": 40.68,
+  "governance_score": 67.35
+ },
+ "ZZ4761651447": {
+  "ticker": "BEMI.SIM",
+  "esg_score": 47.44,
+  "environmental_score": 43.62,
+  "social_score": 29.83,
+  "governance_score": 68.87
+ },
+ "ZZ4835470923": {
+  "ticker": "HLNE.SIM",
+  "esg_score": 82.61,
+  "environmental_score": 84.58,
+  "social_score": 65.26,
+  "governance_score": 98.0
+ },
+ "ZZ4842162604": {
+  "ticker": "YRTH.SIM",
+  "esg_score": 44.87,
+  "environmental_score": 22.47,
+  "social_score": 37.92,
+  "governance_score": 74.23
+ },
+ "ZZ4870692415": {
+  "ticker": "UTHO.SIM",
+  "esg_score": 42.6,
+  "environmental_score": 23.63,
+  "social_score": 35.0,
+  "governance_score": 69.18
+ },
+ "ZZ4900401365": {
+  "ticker": "YRNE.SIM",
+  "esg_score": 24.58,
+  "environmental_score": 24.24,
+  "social_score": 20.11,
+  "governance_score": 29.39
+ },
+ "ZZ5061552896": {
+  "ticker": "OTHO.SIM",
+  "esg_score": 56.75,
+  "environmental_score": 42.25,
+  "social_score": 55.17,
+  "governance_score": 72.84
+ },
+ "ZZ5102925788": {
+  "ticker": "SLNE.SIM",
+  "esg_score": 37.1,
+  "environmental_score": 33.91,
+  "social_score": 25.91,
+  "governance_score": 51.47
+ },
+ "ZZ5180230473": {
+  "ticker": "IHMI.SIM",
+  "esg_score": 43.33,
+  "environmental_score": 30.61,
+  "social_score": 29.34,
+  "governance_score": 70.04
+ },
+ "ZZ5189257154": {
+  "ticker": "PLDA.SIM",
+  "esg_score": 46.7,
+  "environmental_score": 38.11,
+  "social_score": 38.64,
+  "governance_score": 63.36
+ },
+ "ZZ5246983644": {
+  "ticker": "TRNE.SIM",
+  "esg_score": 34.77,
+  "environmental_score": 20.68,
+  "social_score": 19.79,
+  "governance_score": 63.85
+ },
+ "ZZ5361118430": {
+  "ticker": "QILT.SIM",
+  "esg_score": 46.34,
+  "environmental_score": 35.78,
+  "social_score": 40.51,
+  "governance_score": 62.75
+ },
+ "ZZ5368333826": {
+  "ticker": "NRVE.SIM",
+  "esg_score": 32.97,
+  "environmental_score": 13.8,
+  "social_score": 27.81,
+  "governance_score": 57.29
+ },
+ "ZZ5371014967": {
+  "ticker": "NRRO.SIM",
+  "esg_score": 54.93,
+  "environmental_score": 44.25,
+  "social_score": 43.97,
+  "governance_score": 76.57
+ },
+ "ZZ5459428741": {
+  "ticker": "ETHO.SIM",
+  "esg_score": 36.94,
+  "environmental_score": 24.5,
+  "social_score": 25.46,
+  "governance_score": 60.87
+ },
+ "ZZ5472739603": {
+  "ticker": "MRDA.SIM",
+  "esg_score": 69.3,
+  "environmental_score": 74.19,
+  "social_score": 50.99,
+  "governance_score": 82.74
+ },
+ "ZZ5658952269": {
+  "ticker": "AROM.SIM",
+  "esg_score": 31.03,
+  "environmental_score": 5.38,
+  "social_score": 34.83,
+  "governance_score": 52.88
+ },
+ "ZZ5716039208": {
+  "ticker": "FNTH.SIM",
+  "esg_score": 53.65,
+  "environmental_score": 43.33,
+  "social_score": 49.0,
+  "governance_score": 68.63
+ },
+ "ZZ5753519591": {
+  "ticker": "UMIW.SIM",
+  "esg_score": 46.28,
+  "environmental_score": 36.94,
+  "social_score": 25.83,
+  "governance_score": 76.08
+ },
+ "ZZ5872062069": {
+  "ticker": "ATHO.SIM",
+  "esg_score": 68.56,
+  "environmental_score": 65.77,
+  "social_score": 58.51,
+  "governance_score": 81.39
+ },
+ "ZZ6110808024": {
+  "ticker": "FNRO.SIM",
+  "esg_score": 55.28,
+  "environmental_score": 35.92,
+  "social_score": 49.4,
+  "governance_score": 80.52
+ },
+ "ZZ6209758692": {
+  "ticker": "HLDA.SIM",
+  "esg_score": 55.96,
+  "environmental_score": 49.69,
+  "social_score": 50.49,
+  "governance_score": 67.72
+ },
+ "ZZ6274611263": {
+  "ticker": "VRNE.SIM",
+  "esg_score": 45.37,
+  "environmental_score": 26.13,
+  "social_score": 44.12,
+  "governance_score": 65.87
+ },
+ "ZZ6294030254": {
+  "ticker": "WNDA.SIM",
+  "esg_score": 66.56,
+  "environmental_score": 50.47,
+  "social_score": 55.14,
+  "governance_score": 94.07
+ },
+ "ZZ6421135026": {
+  "ticker": "BETH.SIM",
+  "esg_score": 43.15,
+  "environmental_score": 30.12,
+  "social_score": 34.33,
+  "governance_score": 65.01
+ },
+ "ZZ6565594012": {
+  "ticker": "DLNE.SIM",
+  "esg_score": 50.57,
+  "environmental_score": 31.08,
+  "social_score": 39.94,
+  "governance_score": 80.68
+ },
+ "ZZ6600638436": {
+  "ticker": "CRTH.SIM",
+  "esg_score": 50.92,
+  "environmental_score": 42.43,
+  "social_score": 39.21,
+  "governance_score": 71.11
+ },
+ "ZZ6724566174": {
+  "ticker": "WNNE.SIM",
+  "esg_score": 66.45,
+  "environmental_score": 50.25,
+  "social_score": 59.21,
+  "governance_score": 89.9
+ },
+ "ZZ6784765856": {
+  "ticker": "EMIQ.SIM",
+  "esg_score": null,
+  "environmental_score": null,
+  "social_score": null,
+  "governance_score": null
+ },
+ "ZZ6878247183": {
+  "ticker": "YRMI.SIM",
+  "esg_score": null,
+  "environmental_score": null,
+  "social_score": null,
+  "governance_score": null
+ },
+ "ZZ7013139905": {
+  "ticker": "ODAL.SIM",
+  "esg_score": 55.82,
+  "environmental_score": 52.24,
+  "social_score": 33.47,
+  "governance_score": 81.74
+ },
+ "ZZ7031426243": {
+  "ticker": "KLRO.SIM",
+  "esg_score": 48.96,
+  "environmental_score": 34.77,
+  "social_score": 36.84,
+  "governance_score": 75.25
+ },
+ "ZZ7116799431": {
+  "ticker": "ENEM.SIM",
+  "esg_score": 54.95,
+  "environmental_score": 33.92,
+  "social_score": 53.43,
+  "governance_score": 77.5
+ },
+ "ZZ7429020947": {
+  "ticker": "RSTH.SIM",
+  "esg_score": 57.97,
+  "environmental_score": 46.8,
+  "social_score": 49.43,
+  "governance_score": 77.68
+ },
+ "ZZ7668526208": {
+  "ticker": "TRTH.SIM",
+  "esg_score": 74.39,
+  "environmental_score": 60.42,
+  "social_score": 65.2,
+  "governance_score": 97.55
+ },
+ "ZZ7677111380": {
+  "ticker": "UDAD.SIM",
+  "esg_score": 56.3,
+  "environmental_score": 51.96,
+  "social_score": 45.66,
+  "governance_score": 71.28
+ },
+ "ZZ7842677679": {
+  "ticker": "UNEL.SIM",
+  "esg_score": 62.73,
+  "environmental_score": 51.31,
+  "social_score": 52.53,
+  "governance_score": 84.35
+ },
+ "ZZ8088205704": {
+  "ticker": "KLVE.SIM",
+  "esg_score": 47.58,
+  "environmental_score": 38.25,
+  "social_score": 41.55,
+  "governance_score": 62.95
+ },
+ "ZZ8174495102": {
+  "ticker": "IHNE.SIM",
+  "esg_score": 47.58,
+  "environmental_score": 33.62,
+  "social_score": 32.61,
+  "governance_score": 76.5
+ },
+ "ZZ8177648095": {
+  "ticker": "NRMI.SIM",
+  "esg_score": 52.73,
+  "environmental_score": 49.26,
+  "social_score": 43.83,
+  "governance_score": 65.09
+ },
+ "ZZ8256007544": {
+  "ticker": "LRDA.SIM",
+  "esg_score": 53.55,
+  "environmental_score": 41.62,
+  "social_score": 43.61,
+  "governance_score": 75.41
+ },
+ "ZZ8323664160": {
+  "ticker": "DLMI.SIM",
+  "esg_score": 42.76,
+  "environmental_score": 30.81,
+  "social_score": 27.32,
+  "governance_score": 70.14
+ },
+ "ZZ8364374265": {
+  "ticker": "AVEL.SIM",
+  "esg_score": 39.3,
+  "environmental_score": 24.62,
+  "social_score": 29.25,
+  "governance_score": 64.02
+ },
+ "ZZ8387811764": {
+  "ticker": "LRVE.SIM",
+  "esg_score": 28.42,
+  "environmental_score": 17.72,
+  "social_score": 16.9,
+  "governance_score": 50.66
+ },
+ "ZZ8401530036": {
+  "ticker": "GLVE.SIM",
+  "esg_score": 56.21,
+  "environmental_score": 45.79,
+  "social_score": 51.81,
+  "governance_score": 71.03
+ },
+ "ZZ8501441035": {
+  "ticker": "AROL.SIM",
+  "esg_score": 34.99,
+  "environmental_score": 19.3,
+  "social_score": 36.24,
+  "governance_score": 49.43
+ },
+ "ZZ8627833172": {
+  "ticker": "TRDA.SIM",
+  "esg_score": 38.41,
+  "environmental_score": 25.54,
+  "social_score": 27.16,
+  "governance_score": 62.52
+ },
+ "ZZ8771698553": {
+  "ticker": "KLNE.SIM",
+  "esg_score": 58.35,
+  "environmental_score": 48.84,
+  "social_score": 42.57,
+  "governance_score": 83.62
+ },
+ "ZZ8998654587": {
+  "ticker": "IHRO.SIM",
+  "esg_score": 43.49,
+  "environmental_score": 35.91,
+  "social_score": 30.34,
+  "governance_score": 64.22
+ },
+ "ZZ9034309509": {
+  "ticker": "UROR.SIM",
+  "esg_score": 48.42,
+  "environmental_score": 42.59,
+  "social_score": 35.94,
+  "governance_score": 66.75
+ },
+ "ZZ9048158322": {
+  "ticker": "FNMI.SIM",
+  "esg_score": 41.8,
+  "environmental_score": 33.74,
+  "social_score": 28.22,
+  "governance_score": 63.44
+ },
+ "ZZ9052091054": {
+  "ticker": "LRTH.SIM",
+  "esg_score": 33.32,
+  "environmental_score": 24.55,
+  "social_score": 19.97,
+  "governance_score": 55.44
+ },
+ "ZZ9281791185": {
+  "ticker": "LRMI.SIM",
+  "esg_score": 35.2,
+  "environmental_score": 26.05,
+  "social_score": 25.3,
+  "governance_score": 54.24
+ },
+ "ZZ9301204383": {
+  "ticker": "GLTH.SIM",
+  "esg_score": 53.8,
+  "environmental_score": 33.16,
+  "social_score": 47.09,
+  "governance_score": 81.14
+ },
+ "ZZ9319371620": {
+  "ticker": "ZLRO.SIM",
+  "esg_score": 40.41,
+  "environmental_score": 29.59,
+  "social_score": 37.01,
+  "governance_score": 54.62
+ },
+ "ZZ9505300672": {
+  "ticker": "SLDA.SIM",
+  "esg_score": 40.24,
+  "environmental_score": 21.72,
+  "social_score": 32.92,
+  "governance_score": 66.08
+ },
+ "ZZ9548795698": {
+  "ticker": "UNEM.SIM",
+  "esg_score": 40.97,
+  "environmental_score": 34.36,
+  "social_score": 26.83,
+  "governance_score": 61.72
+ },
+ "ZZ9568064918": {
+  "ticker": "UMIB.SIM",
+  "esg_score": 50.7,
+  "environmental_score": 32.61,
+  "social_score": 49.7,
+  "governance_score": 69.79
+ },
+ "ZZ9667516727": {
+  "ticker": "ZLDA.SIM",
+  "esg_score": 22.23,
+  "environmental_score": 1.47,
+  "social_score": 17.73,
+  "governance_score": 47.5
+ },
+ "ZZ9697806437": {
+  "ticker": "JRNE.SIM",
+  "esg_score": 38.35,
+  "environmental_score": 22.79,
+  "social_score": 29.82,
+  "governance_score": 62.45
+ },
+ "ZZ9767408874": {
+  "ticker": "NRTH.SIM",
+  "esg_score": 47.46,
+  "environmental_score": 41.82,
+  "social_score": 31.2,
+  "governance_score": 69.36
+ },
+ "ZZ9770136058": {
+  "ticker": "MRMI.SIM",
+  "esg_score": 43.49,
+  "environmental_score": 33.5,
+  "social_score": 36.09,
+  "governance_score": 60.89
+ },
+ "ZZ9891048000": {
+  "ticker": "EVEB.SIM",
+  "esg_score": 61.23,
+  "environmental_score": 43.6,
+  "social_score": 55.17,
+  "governance_score": 84.9
+ },
+ "ZZ9892757989": {
+  "ticker": "QILV.SIM",
+  "esg_score": 63.4,
+  "environmental_score": 58.05,
+  "social_score": 54.8,
+  "governance_score": 77.36
+ },
+ "ZZ9920436192": {
+  "ticker": "HLVE.SIM",
+  "esg_score": 65.35,
+  "environmental_score": 63.09,
+  "social_score": 51.33,
+  "governance_score": 81.64
+ },
+ "ZZ9973828881": {
+  "ticker": "WNMI.SIM",
+  "esg_score": 28.24,
+  "environmental_score": 19.05,
+  "social_score": 17.24,
+  "governance_score": 48.44
+ },
+ "ZZ9994547999": {
+  "ticker": "UDAQ.SIM",
+  "esg_score": 68.26,
+  "environmental_score": 62.99,
+  "social_score": 52.69,
+  "governance_score": 89.09
+ }
+}
