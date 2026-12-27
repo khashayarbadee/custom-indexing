@@ -12,7 +12,7 @@ Pick an index, exclude companies, sectors, industry groups or low ESG scores, ch
 
 Leaving companies out of an index also shifts what the rest is exposed to. Without Energy, for example, the portfolio may also hold less value and more growth than the index. The optimizer chooses new weights that bring sector, industry and factor exposure back as close to the index as possible, by solving one convex problem:
 
-$$\min_x \;\; \lambda_s \tfrac{1}{2}\lVert P^\top x - y\rVert_1 \;+\; \lambda_I \tfrac{1}{2}\lVert Q^\top x - z\rVert_1 \;+\; \lambda_f \lVert F_C^\top x_C - f_C\rVert_2^2$$
+$$\min_x \quad \lambda_s \tfrac{1}{2}\lVert P^\top x - y\rVert_1 + \lambda_I \tfrac{1}{2}\lVert Q^\top x - z\rVert_1 + \lambda_f \lVert F_C^\top x_C - f_C\rVert_2^2$$
 
 $$\text{subject to} \quad \sum_i x_i = 1, \quad x \ge 0, \quad x_i = 0 \text{ for excluded companies}$$
 

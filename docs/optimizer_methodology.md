@@ -35,7 +35,7 @@ The user supplies three weights (lambdas) controlling how much each matters.
 - Sector and industry membership is known, so the sector and industry terms of
   the objective can use **every** non-excluded stock.
 - Factor data is **sometimes missing**, so the factor term can only use stocks
-  with complete factor data. This is handled by the $C$/$M$ partition (Section 4).
+  with complete factor data. This is handled by the $C$ and $M$ partition (Section 4).
 
 ---
 
@@ -52,8 +52,8 @@ The user supplies three weights (lambdas) controlling how much each matters.
 | $S$ | number of sectors |
 | $I$ | number of industry groups |
 | $K$ | number of factors |
-| $P \in \{0,1\}^{N\times S}$ | sector membership matrix: $P_{i,s}=1$ if stock $i$ is in sector $s$ |
-| $Q \in \{0,1\}^{N\times I}$ | industry membership matrix: $Q_{i,g}=1$ if stock $i$ is in industry group $g$ |
+| $P \in \lbrace 0,1 \rbrace ^{N\times S}$ | sector membership matrix: $P_{i,s}=1$ if stock $i$ is in sector $s$ |
+| $Q \in \lbrace 0,1 \rbrace ^{N\times I}$ | industry membership matrix: $Q_{i,g}=1$ if stock $i$ is in industry group $g$ |
 | $F \in \mathbb{R}^{N\times K}$ | factor loading matrix: $F_{i,k}$ = factor $k$ score of stock $i$ |
 | $F_C \in \mathbb{R}^{\lvert C\rvert\times K}$ | factor matrix **restricted to rows in $C$** (the $M$ rows are absent) |
 | $x_C$ | portfolio weights restricted to stocks in $C$ |
@@ -102,7 +102,7 @@ factor (e.g. `Quality`, `Value`, `Growth`, `Momentum`, `Size`, `Volatility`,
 
 The `Index Weight (%)` column is in **percent** (e.g. `5.25` means 5.25%). Convert to fractions and renormalize so they sum to exactly 1:
 
-$$w_i = \frac{\text{weight\_pct}_i / 100}{\sum_j \text{weight\_pct}_j / 100}$$
+$$w_i = \frac{\text{weight}_i / 100}{\sum_j \text{weight}_j / 100}$$
 
 ### Step 5.2 — Partition stocks into $C$ and $M$
 
@@ -161,18 +161,18 @@ A maximum weight per stock and a turnover limit are not implemented.
 
 Minimize the weighted sum of three deviation terms:
 
-$$\min_x \;\; \lambda_s\, D_s(x) \;+\; \lambda_I\, D_I(x) \;+\; \lambda_f\, D_f(x)$$
+$$\min_x \quad \lambda_s D_s(x) + \lambda_I D_I(x) + \lambda_f D_f(x)$$
 
 ### Term 1 — Sector deviation (L1 / Total Variation) — uses ALL stocks
 
-$$D_s(x) = \frac{1}{2}\sum_{s=1}^{S} \left|\, (P^\top x)_s - y_s \,\right| = \frac{1}{2}\lVert P^\top x - y\rVert_1$$
+$$D_s(x) = \frac{1}{2}\sum_{s=1}^{S} \left| (P^\top x)_s - y_s \right| = \frac{1}{2}\lVert P^\top x - y\rVert_1$$
 
 This is the **Total Variation** distance: the fraction of the portfolio's capital
 that sits in the "wrong" sector relative to the index. Range $[0,1]$.
 
 ### Term 2 — Industry Group deviation (L1 / Total Variation) — uses ALL stocks
 
-$$D_I(x) = \frac{1}{2}\sum_{g=1}^{I} \left|\, (Q^\top x)_g - z_g \,\right| = \frac{1}{2}\lVert Q^\top x - z\rVert_1$$
+$$D_I(x) = \frac{1}{2}\sum_{g=1}^{I} \left| (Q^\top x)_g - z_g \right| = \frac{1}{2}\lVert Q^\top x - z\rVert_1$$
 
 Same structure as Term 1, at the finer industry-group granularity.
 
@@ -230,8 +230,8 @@ to zero and the rest are renormalized to sum to 1.
 
 ## 11. Outputs
 
-- **Portfolio weights** $x^*$ for every stock that is held.
-- **Deviations** $D_s(x^*)$, $D_I(x^*)$ and $D_f(x^*)$, from `achieved_deviations()`,
+- **Portfolio weights** $x^{\ast}$ for every stock that is held.
+- **Deviations** $D_s(x^{\ast})$, $D_I(x^{\ast})$ and $D_f(x^{\ast})$, from `achieved_deviations()`,
   which show how closely the portfolio matches the index.
 
 ---
@@ -244,7 +244,7 @@ to zero and the rest are renormalized to sum to 1.
 - **Industry Group is a refinement of Sector** in GICS. Matching industry groups
   exactly also matches sectors. If the user wants to avoid redundancy, they may set
   $\lambda_s = 0$ and rely on $\lambda_I$ alone.
-- **Missing factor data is handled by the $C$/$M$ partition** (Sections 4–5).
+- **Missing factor data is handled by the $C$ and $M$ partition** (Sections 4–5).
   No imputation is performed; $M$ stocks simply don't appear in the factor term.
 - **Sector/industry data is expected to be complete**, so $P$ and $Q$ cover every
   non-excluded stock. A stock with a missing sector or industry stays in the universe but
